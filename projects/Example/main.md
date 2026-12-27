@@ -2,12 +2,15 @@
 title: Glass Jar Herb Planters
 author: Example name
 date: YYYY-MM-DD
-tags: [glass, kitchen, gardening, beginner]
+tags: [glass, kitchen, gardening, beginner, example]
 description: Turn empty pasta sauce jars into a space-saving indoor herb garden.
 ---
 
-### ATTENTION! THIS IS AN EXAMPLE PROJECT MADE USING AI WRITING TOOLS. PLEASE USE THIS FORMAT FOR REFERENCE. THE CONTENT WITHIN THIS GUIDE HAS NOT BEEN REVIEWED BY A HUMAN
+### Warnings & saftey information
+ATTENTION! THIS IS AN EXAMPLE PROJECT MADE WITH THE ASSISTANCE AI WRITING TOOLS. PLEASE USE THIS FORMAT FOR REFERENCE. THE CONTENT WITHIN THIS GUIDE HAS NOT BEEN TESTED BY A HUMAN.
 Made with Gemma4-E4B, TRM.
+Glass is easy to break! Be careful when handling it.
+Water can burn you! Be mindful of the temperature.
 
 # Glass Jar Herb Planters
 
