@@ -38,3 +38,7 @@ Mist or water just enough to dampen the soil—avoid pooling water at the bottom
 ## Tips & Variations
 * **Wall-mounted option:** Wrap metal hose clamps around the neck of each jar and screw them onto a piece of scrap pallet wood.
 * **Sunlight:** Place jars on a south-facing windowsill for at least 6 hours of indirect light per day.
+
+## Pictures
+
+![Finished herb planters](final.jpg)
